@@ -17,7 +17,7 @@ jobs:
                   node-version: 18
             - run: npm ci
             - name: Install ggshield
-              run: pipx install ggshield
+              run: pipx install ggshield==1.57.0
             - run: npm test
 
     publish-gpr:
@@ -34,7 +34,7 @@ jobs:
                   registry-url: https://npm.pkg.github.com/
             - run: npm ci
             - name: Install ggshield
-              run: pipx install ggshield
+              run: pipx install ggshield==1.57.0
             - run: npm publish
               env:
                   GITGUARDIAN_API_KEY: ${{ secrets.GITGUARDIAN_API_KEY }}
