@@ -270,4 +270,5 @@ export type RegionType =
     | "AZURE_EU"
     | "GCP_NA"
     | "GCP_EU"
+    // eslint-disable-next-line @typescript-eslint/ban-types -- part of the published types; change it in a release
     | (string & {});

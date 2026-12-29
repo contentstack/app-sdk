@@ -146,7 +146,9 @@ export interface Asset extends AnyProperty {
 
 export interface PublishDetails extends AnyProperty {
     entries: Array<Entry>;
+    // eslint-disable-next-line @typescript-eslint/ban-types -- part of the published types; change it in a release
     environments: Array<String>;
+    // eslint-disable-next-line @typescript-eslint/ban-types -- part of the published types; change it in a release
     locales: Array<String>;
     publish_with_reference: boolean;
     rules: GenericObjectType;
